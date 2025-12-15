@@ -1,16 +1,110 @@
-# React + Vite
+# Health Insurance by Education Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An interactive data visualization dashboard exploring the relationship between education level and health insurance coverage in the United States (2010-2024).
 
-Currently, two official plugins are available:
+## 🔗 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+**[View the Dashboard →](https://joe-johnson-23.github.io/health-insurance-dashboard)**
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 📊 Overview
 
-## Expanding the ESLint configuration
+This dashboard visualizes data from the U.S. Census Bureau's American Community Survey (Table B27019), revealing how education level impacts health insurance coverage. Key findings include:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Adults without a high school diploma are **5-6x more likely** to be uninsured than college graduates
+- The Affordable Care Act (2014) dramatically reduced uninsured rates across all education levels
+- Illinois consistently outperforms the national average in coverage rates
+
+---
+
+## ✨ Features
+
+### Visualizations
+- **Trend Charts** — Uninsured rates over time by education level
+- **Stacked Bar Charts** — Coverage type breakdown (private, public, uninsured)
+- **Doughnut Charts** — Illinois coverage distribution
+- **Radar Charts** — Illinois 2010 vs 2024 comparison
+- **Comparison Charts** — Illinois vs National side-by-side
+
+### Interactivity
+- 🎛️ Filter by education level (toggle on/off)
+- 📅 Adjust year range with sliders
+- ✨ Animated number counters
+- 🎬 Scroll-triggered animations
+- 📥 Download charts as PNG
+- 📊 Data Explorer with CSV export
+
+---
+
+## 🛠️ Technologies
+
+- **React** — UI framework
+- **Chart.js + react-chartjs-2** — Data visualization
+- **Framer Motion** — Animations
+- **Vite** — Build tool
+- **GitHub Pages** — Hosting
+
+---
+
+## 📁 Project Structure
+
+```
+src/
+├── components/
+│   ├── TrendChart.jsx        # Line charts
+│   ├── StackedBarChart.jsx   # Stacked bar charts
+│   ├── DoughnutChart.jsx     # Doughnut/pie charts
+│   ├── RadarChart.jsx        # Radar charts
+│   ├── StatCard.jsx          # Animated stat cards
+│   ├── DataTable.jsx         # Data explorer tables
+│   └── ...
+├── data/
+│   ├── healthInsurance.js    # National dataset
+│   └── illinois.js           # Illinois dataset
+└── App.jsx                   # Main dashboard
+```
+
+---
+
+## 📈 Data Source
+
+**U.S. Census Bureau, American Community Survey**  
+Table B27019: Health Insurance Coverage by Educational Attainment  
+Years: 2010-2024 (excluding 2020 due to COVID-19 survey disruption)
+
+---
+
+## 🚀 Run Locally
+
+```bash
+# Clone the repo
+git clone https://github.com/Joe-Johnson-23/health-insurance-dashboard.git
+
+# Install dependencies
+cd health-insurance-dashboard
+npm install
+
+# Start development server
+npm run dev
+
+# Build for production
+npm run build
+
+# Deploy to GitHub Pages
+npm run deploy
+```
+
+---
+
+## 👨‍💻 About the Developer
+
+I'm Joe Johnson, a developer passionate about data visualization and making complex information accessible through interactive web experiences.
+
+**[View More Projects →](https://github.com/Joe-Johnson-23)**
+
+---
+
+## 📄 License
+
+MIT License — feel free to use this code for your own projects!
